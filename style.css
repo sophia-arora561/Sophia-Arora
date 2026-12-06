@@ -214,3 +214,7 @@ body[data-page="media"]{--accent:var(--fern)}
 .tl-item,.pcard{border-left-color:var(--accent)}
 .icard{border-top-color:var(--accent)}
 .pcard .p-presented{background:rgba(224,182,87,.12)}
+
+/* home: readable text panel + crisper photo */
+.hero .card{padding:34px 32px 30px;background:rgba(13,24,18,.7);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border:1px solid rgba(143,179,106,.28);border-radius:30px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.card .avatar-lg,.avatar-lg{image-rendering:auto;object-position:center 22%;-webkit-backface-visibility:hidden;transform:translateZ(0)}

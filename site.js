@@ -50,7 +50,7 @@ const PRESENTATIONS = [
     context: "GEOG 476: GIS Practicum · Texas A&M University",
     concept: "Assessed how safe it is for students to walk and bike to school by classifying roadway traffic stress, in order to identify neighborhoods that already support safe routes and highlight areas where transportation planning could improve. Road type, speed, and sidewalk presence were scored for streets in the Creek View and Forest Ridge Elementary attendance zones for a client, with the final map and database delivered to him.",
     skills: "Level of Traffic Stress analysis, network analysis, data standardization, GIS mapping, stakeholder engagement",
-    link: "LTS-Analysis-CSISD.pptx", linkLabel: "View presentation (PowerPoint)"
+    link: "LTS-Analysis-CSISD.pdf", linkLabel: "View presentation (PDF)"
   },
 
   {
@@ -107,7 +107,7 @@ const PRESENTATIONS = [
 ];
 
 const NAV = [
-  ["home", "Homepage", "index.html"],
+  ["home", "Home", "index.html"],
   ["about", "About", "about.html"],
   ["education", "Education", "education.html"],
   ["experience", "Experience", "experience.html"],
