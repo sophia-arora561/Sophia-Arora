@@ -145,7 +145,7 @@ function bannerHTML(page) {
   const chips = SITE.links.filter(l => l.url).map(l =>
       `<a class="chip" href="${esc(l.url)}" target="_blank" rel="noopener">${l.icon} ${esc(l.label)}</a>`)
     .concat(SITE.email ? [`<a class="chip" href="mailto:${esc(SITE.email)}">✉️ Email</a>`] : [])
-    .concat([`<a class="chip" href="${esc(SITE.cv)}">📄 CV <small>· updated ${esc(SITE.cvUpdated)}</small></a>`]).join("");
+    .concat([`<a class="chip" href="${esc(SITE.cv)}">📄 CV</a>`]).join("");
   return `<div class="banner-art">${art}</div>
     <div class="banner-info">
       <img class="avatar-lg" src="${esc(SITE.photo)}" alt="Photo of ${esc(SITE.name)}">
