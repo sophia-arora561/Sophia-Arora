@@ -69,7 +69,12 @@ const PRESENTATIONS = [
     skills: "Team leadership, geodatabase design, SQL, Microsoft Access, SQL Server Management, ArcGIS Online, bivariate mapping, dashboards, presenting",
     link: "Geodatabases-Pollution-Health.pdf", linkLabel: "View presentation (PDF)",
     presented: "TxGIS Day 2025 · Texas A&M University, College Station, Texas",
-    extra: [{ label: "TxGIS Day session page", url: "https://txgisday.org/sessions/details/53efeeed-32bb-422a-a39c-b9a5406da68b" }]
+    note: { text: "To further support the project, recordings narrated by Jaquelin Quintero Ortiz are included alongside the dashboards (all indicated below).", linkLabel: "Jaquelin on LinkedIn", url: "https://www.linkedin.com/in/jaquelin-quintero-ortiz-7801a8336/" },
+    extra: [
+      { label: "Air Pollution Dashboard (video)", url: "https://drive.google.com/file/d/1_VK4tz4QRBiHX4ql8ThKIY1zNRW_gLZb/view" },
+      { label: "Noise Pollution Dashboard (video)", url: "https://drive.google.com/file/d/1_X71auykiZjapGEb74nMqoPOpMV4rsGw/view?t=3.438" },
+      { label: "TxGIS Day session page", url: "https://txgisday.org/sessions/details/53efeeed-32bb-422a-a39c-b9a5406da68b" }
+    ]
   },
   {
     title: "Flooding Dilemma: Ruidoso, New Mexico",
@@ -308,6 +313,7 @@ function renderPresentations(root) {
     <p class="p-row"><b>Overall concept:</b> ${esc(p.concept)}</p>
     ${p.presented ? `<p class="p-row p-presented"><b>🎤 Presented at:</b> ${esc(p.presented)}</p>` : ""}
     ${p.skills ? `<div class="tl-skills"><strong>Skills:</strong> ${esc(p.skills)}</div>` : ""}
+    ${p.note ? `<p class="p-note">🎧 ${esc(p.note.text)} <a href="${esc(p.note.url)}" target="_blank" rel="noopener">${esc(p.note.linkLabel)}</a></p>` : ""}
     <div class="p-actions">${p.link ? `<a class="pbtn" href="${esc(p.link)}" target="_blank" rel="noopener">📄 ${esc(p.linkLabel || "View presentation")}</a>` : (p.placeholder ? `<span class="pbtn soon">⏳ ${esc(p.placeholder)}</span>` : "")}${(p.extra || []).map(e => `<a class="pbtn alt" href="${esc(e.url)}" target="_blank" rel="noopener">🔗 ${esc(e.label)}</a>`).join("")}</div>
   </article>`).join("");
 }

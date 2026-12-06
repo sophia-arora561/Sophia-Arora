@@ -224,3 +224,7 @@ body[data-page="media"]{--accent:var(--fern)}
 .soon-box .soon-icon{font-size:44px;margin-bottom:6px}
 .soon-box h3{margin:0 0 8px;font-size:24px;color:var(--gold)}
 .soon-box p{margin:0 auto;max-width:440px;color:var(--muted,#b9b3a3)}
+
+.p-note{margin:2px 0 12px;font-size:14px;color:var(--muted,#b9b3a3);line-height:1.5}
+.p-note a{white-space:nowrap}
+.p-note{margin-top:12px}
